@@ -1,0 +1,458 @@
+city,area_name,category,cluster,listings,avg_price_per_sqft,median_price,median_area_sqft,avg_bedrooms,share_houses,pc1,pc2
+Faisalabad,Al Noor Garden,Mid-range,0,45,7184.529,8500000.0,1361.3,3.556,1.0,-0.272,-0.281
+Faisalabad,Amin Town,Mid-range,0,20,6958.7,14450000.0,1905.8,4.1,1.0,0.206,0.335
+Faisalabad,Canal Road,Mid-range,0,122,8132.046,15000000.0,1905.8,4.107,0.951,0.581,0.038
+Faisalabad,D Type Colony,Mid-range,0,17,6746.253,7500000.0,1089.0,3.765,1.0,-0.537,-0.275
+Faisalabad,Eden Gardens,Mid-range,0,106,7581.347,10000000.0,1361.3,3.651,1.0,0.011,-0.23
+Faisalabad,Eden Orchard,Mid-range,0,36,7004.272,10000000.0,1361.3,3.361,1.0,-0.159,-0.059
+Faisalabad,Eden Valley,Mid-range,0,139,9143.977,18000000.0,1905.8,3.957,1.0,1.023,-0.027
+Faisalabad,Four Season Housing,Cheap,2,34,6479.897,7502500.0,1361.3,3.147,1.0,-0.624,-0.187
+Faisalabad,Ghalib City,Cheap,2,18,5785.772,7500000.0,1361.3,3.333,1.0,-0.869,0.057
+Faisalabad,Ghulam Mohammad Abad,Mid-range,0,29,8870.931,10000000.0,1116.2,4.103,1.0,0.351,-0.569
+Faisalabad,Green Town,Cheap,2,36,5494.878,7300000.0,1361.3,3.389,1.0,-1.008,0.14
+Faisalabad,Gulfishan Colony,Cheap,2,21,6271.119,7000000.0,1361.3,3.524,1.0,-0.766,-0.188
+Faisalabad,Gulistan Colony No 1,Mid-range,0,20,7675.07,10500000.0,1361.3,4.1,1.0,0.088,-0.206
+Faisalabad,Gulshan e Madina,Mid-range,0,16,6829.288,15000000.0,2069.15,4.0,1.0,0.204,0.414
+Faisalabad,Jaranwala Road,Cheap,2,40,4507.595,5250000.0,1361.3,3.4,1.0,-1.776,0.228
+Faisalabad,Jhang Road,Cheap,2,30,6433.277,7500000.0,1361.3,3.967,1.0,-0.64,-0.172
+Faisalabad,Khayaban Colony,Cheap,2,27,5698.485,7500000.0,1361.3,4.0,1.0,-0.902,0.09
+Faisalabad,Khayaban Colony 2,Mid-range,0,27,5701.104,15000000.0,2722.5,4.37,1.0,-0.185,0.804
+Faisalabad,Lahore - Sheikhupura - Faisalabad Road,Cheap,2,26,5486.392,5050000.0,1034.55,3.308,1.0,-1.392,-0.237
+Faisalabad,Madina Town,Mid-range,0,90,7800.344,15500000.0,1905.8,4.3,0.978,0.525,0.161
+Faisalabad,Manawala,Cheap,2,15,4455.553,5000000.0,1089.0,2.8,1.0,-1.851,0.202
+Faisalabad,Mansoorabad,Cheap,2,27,6441.544,6000000.0,952.9,3.519,1.0,-0.868,-0.405
+Faisalabad,Millat Road,Cheap,2,41,5380.668,5000000.0,952.9,3.439,1.0,-1.444,-0.205
+Faisalabad,Millat Town,Cheap,2,42,4610.895,8250000.0,1905.8,3.857,1.0,-1.261,0.645
+Faisalabad,Muslim Town,Mid-range,0,35,6399.517,12500000.0,2096.3,4.457,1.0,-0.124,0.367
+Faisalabad,Narwala Road,Cheap,2,16,5110.738,4250000.0,925.65,3.312,1.0,-1.723,-0.262
+Faisalabad,Nisar Colony,Cheap,2,46,7038.237,6500000.0,980.1,3.457,1.0,-0.594,-0.514
+Faisalabad,Nishatabad,Cheap,2,19,4424.211,3200000.0,816.8,2.895,1.0,-2.327,-0.243
+Faisalabad,Officers Colony,Mid-range,0,40,7366.588,15000000.0,1905.8,4.3,1.0,0.368,0.251
+Faisalabad,Others,Cheap,2,40,5900.405,7500000.0,1361.3,3.65,1.0,-0.827,0.015
+Faisalabad,Peoples Colony No 1,Mid-range,0,41,10165.146,17500000.0,1905.8,4.22,0.976,1.222,-0.285
+Faisalabad,Peoples Colony No 2,Mid-range,0,40,7032.673,12500000.0,1905.8,4.55,1.0,0.08,0.163
+Faisalabad,Rachna Town,Cheap,2,17,6208.941,6800000.0,1361.3,3.294,1.0,-0.818,-0.197
+Faisalabad,Saeed Colony,Mid-range,0,20,7600.985,25000000.0,3539.3,4.6,1.0,0.963,0.711
+Faisalabad,Samanabad,Mid-range,0,22,8247.782,9250000.0,1361.3,3.864,1.0,0.113,-0.492
+Faisalabad,Samundari Road,Cheap,2,101,5474.956,6200000.0,1089.0,3.515,1.0,-1.185,-0.02
+Faisalabad,Sargodha Road,Cheap,2,36,5995.914,9000000.0,1361.3,3.5,1.0,-0.604,0.168
+Faisalabad,Satiana Road,Mid-range,0,181,6371.899,10000000.0,1361.3,3.95,1.0,-0.364,0.146
+Faisalabad,Sheikh Colony,Mid-range,0,17,7806.935,20000000.0,2041.9,4.471,1.0,0.79,0.423
+Faisalabad,Wapda City,Mid-range,0,123,5986.556,15000000.0,2722.5,4.52,1.0,-0.08,0.699
+Faisalabad,Yousaf Town,Cheap,2,16,5086.419,5000000.0,1089.0,3.25,1.0,-1.566,-0.083
+Islamabad,Ali Pur,Cheap,2,29,3665.648,4250000.0,1143.5,3.103,1.0,-2.44,0.456
+Islamabad,Alipur Farash,Cheap,2,26,4521.515,5000000.0,1361.3,3.5,1.0,-1.82,0.171
+Islamabad,Arsalan Town,Cheap,2,20,3797.335,4900000.0,1361.3,3.1,1.0,-2.217,0.527
+Islamabad,B-17,Cheap,2,293,5803.555,8500000.0,1361.3,3.235,0.512,-0.733,0.18
+Islamabad,Bahria Town,Mid-range,0,609,8337.372,22500000.0,2722.5,4.016,0.749,1.054,0.402
+Islamabad,Bani Gala,Mid-range,0,297,5979.591,16500000.0,2722.5,4.7,0.97,0.016,0.8
+Islamabad,Bhara kahu,Cheap,2,208,5393.935,7000000.0,1633.5,4.308,0.966,-1.092,0.137
+Islamabad,Burma Town,Cheap,2,53,4135.674,4200000.0,1089.0,2.962,1.0,-2.192,0.183
+Islamabad,CBR Town,Mid-range,0,179,6885.381,15800000.0,2178.0,5.078,0.989,0.276,0.45
+Islamabad,Chak Shahzad,Mid-range,0,17,7100.294,15500000.0,1905.8,3.941,0.765,0.322,0.364
+Islamabad,Chatha Bakhtawar,Cheap,2,39,5994.11,8200000.0,1361.3,4.051,1.0,-0.7,0.073
+Islamabad,D-12,Premium,1,166,14746.528,19000000.0,1347.65,4.199,0.922,2.11,-1.003
+Islamabad,D-17,Cheap,2,154,5221.718,11000000.0,1905.8,3.539,0.539,-0.695,0.674
+Islamabad,DHA Defence,Mid-range,0,1147,6249.423,18500000.0,2722.5,3.983,0.707,0.229,0.822
+Islamabad,Diplomatic Enclave,Premium,1,52,17223.996,35000000.0,2123.6,2.212,0.0,3.076,-0.708
+Islamabad,E-11,Premium,1,632,10089.053,22500000.0,2178.0,4.071,0.506,1.465,-0.009
+Islamabad,E-18,Mid-range,0,15,7991.313,9500000.0,2178.0,3.867,0.933,0.072,-0.396
+Islamabad,E-7,Premium,1,34,19269.55,200000000.0,10345.5,5.118,1.0,5.117,0.849
+Islamabad,Emaar Canyon Views,Mid-range,0,26,5346.496,34000000.0,6261.75,4.346,1.0,0.521,1.788
+Islamabad,F-10,Premium,1,370,13310.365,80000000.0,5445.0,5.235,0.741,3.373,0.702
+Islamabad,F-11,Premium,1,525,11113.762,32500000.0,3267.0,4.333,0.482,2.054,0.161
+Islamabad,F-15,Mid-range,0,19,7929.489,25500000.0,2722.5,5.211,0.842,1.075,0.64
+Islamabad,F-17,Mid-range,0,121,5995.636,15000000.0,2178.0,4.959,0.793,-0.077,0.696
+Islamabad,F-6,Premium,1,127,16648.467,100000000.0,5989.5,5.575,1.0,4.086,0.449
+Islamabad,F-7,Premium,1,193,19150.048,140000000.0,7078.5,6.171,1.0,4.736,0.494
+Islamabad,F-8,Premium,1,239,18135.517,112500000.0,6534.0,5.184,0.812,4.393,0.386
+Islamabad,FECHS,Mid-range,0,119,5982.362,13000000.0,1905.8,4.067,0.849,-0.229,0.553
+Islamabad,Faisal Town - F-18,Mid-range,0,25,6828.88,15500000.0,2178.0,4.36,0.76,0.238,0.448
+Islamabad,G-10,Premium,1,210,11709.63,24750000.0,1864.95,4.376,0.833,1.885,-0.233
+Islamabad,G-11,Premium,1,534,11470.874,19000000.0,1824.1,3.637,0.543,1.568,-0.461
+Islamabad,G-13,Premium,1,714,12157.409,24900000.0,1905.8,4.786,0.927,1.973,-0.307
+Islamabad,G-14,Premium,1,53,11607.279,18500000.0,1524.6,5.302,1.0,1.566,-0.514
+Islamabad,G-15,Mid-range,0,369,6966.766,18400000.0,2178.0,4.461,0.623,0.458,0.582
+Islamabad,G-6,Premium,1,37,12431.597,90000000.0,6534.0,5.432,1.0,3.347,0.971
+Islamabad,G-7,Mid-range,0,18,9743.889,18000000.0,2178.0,4.111,0.611,1.16,-0.165
+Islamabad,G-8,Premium,1,81,13300.135,25000000.0,1796.9,3.951,0.889,2.171,-0.497
+Islamabad,G-9,Premium,1,219,12822.939,33000000.0,2722.5,4.781,0.982,2.378,-0.132
+Islamabad,GT Road,Cheap,2,17,4968.318,4100000.0,1143.5,1.882,0.0,-1.821,-0.238
+Islamabad,Ghauri Town,Mid-range,0,509,6476.176,8500000.0,1361.3,3.778,0.976,-0.496,-0.057
+Islamabad,Green Avenue,Mid-range,0,32,10359.303,15500000.0,1511.0,4.75,1.0,1.138,-0.451
+Islamabad,Gulberg,Cheap,2,284,6345.549,6400000.0,980.1,1.87,0.06,-0.833,-0.306
+Islamabad,H-13,Cheap,2,202,5972.921,7500000.0,1361.3,3.683,0.653,-0.8,-0.012
+Islamabad,I-10,Premium,1,264,11563.058,17500000.0,1633.5,4.345,0.992,1.5,-0.563
+Islamabad,I-11,Cheap,2,18,5245.828,5350000.0,1157.1,2.667,0.167,-1.429,-0.08
+Islamabad,I-12,Cheap,2,19,6003.553,4000000.0,1089.0,2.632,0.263,-1.438,-0.672
+Islamabad,I-13,Cheap,2,22,6028.955,8750000.0,1361.3,4.591,1.0,-0.621,0.127
+Islamabad,I-14,Mid-range,0,81,8076.62,12000000.0,1524.6,4.037,1.0,0.336,-0.178
+Islamabad,I-8,Premium,1,368,14521.483,56000000.0,3866.0,6.144,0.935,3.193,0.146
+Islamabad,I-9,Premium,1,53,11097.485,22000000.0,1824.1,4.189,1.0,1.648,-0.238
+Islamabad,Islamabad - Murree Expressway,Cheap,2,25,6112.952,8500000.0,1905.8,2.8,0.44,-0.621,0.067
+Islamabad,Islamabad Expressway,Cheap,2,41,6437.173,7300000.0,1306.8,2.951,0.293,-0.667,-0.201
+Islamabad,Islamabad Highway,Mid-range,0,28,6696.214,8436000.0,1157.05,3.036,0.464,-0.432,-0.137
+Islamabad,Jhangi Syedan,Cheap,2,30,4540.093,4900000.0,1361.3,3.367,1.0,-1.832,0.141
+Islamabad,Karakoram Diplomatic Enclave,Premium,1,15,21779.807,50000000.0,2286.9,2.0,0.0,3.951,-0.846
+Islamabad,Kashmir Highway,Premium,1,27,12210.37,14500000.0,1633.5,3.556,0.741,1.424,-0.875
+Islamabad,Khanna Pul,Cheap,2,22,5561.8,6550000.0,1089.0,3.864,0.955,-1.094,0.002
+Islamabad,Koral Chowk,Cheap,2,21,4549.129,4000000.0,952.9,3.238,0.905,-2.037,-0.073
+Islamabad,Korang Town,Mid-range,0,84,6072.393,13500000.0,1905.8,4.512,0.869,-0.158,0.559
+Islamabad,Kuri Road,Mid-range,0,36,6028.547,11500000.0,2178.0,3.833,1.0,-0.339,0.409
+Islamabad,Lehtarar Road,Cheap,2,42,4692.055,4750000.0,1361.3,3.571,0.976,-1.793,0.038
+Islamabad,Margalla Town,Premium,1,19,11940.321,18000000.0,1633.5,4.737,1.0,1.599,-0.603
+Islamabad,National Police Foundation,Mid-range,0,35,6131.18,16000000.0,2722.5,5.086,0.914,0.038,0.714
+Islamabad,National Police Foundation O-9,Mid-range,0,97,5372.889,16000000.0,2722.5,4.794,0.907,-0.247,0.999
+Islamabad,Naval Anchorage,Mid-range,0,58,8015.826,24250000.0,3811.5,5.034,1.0,1.046,0.564
+Islamabad,PWD Housing Scheme,Mid-range,0,177,5864.493,15500000.0,2722.5,4.723,0.898,-0.09,0.777
+Islamabad,PWD Road,Cheap,2,24,6036.958,3750000.0,1306.8,3.208,0.458,-1.493,-0.75
+Islamabad,Pakistan Town,Mid-range,0,153,5987.625,13000000.0,2722.5,4.301,0.908,-0.227,0.551
+Islamabad,Park Road,Mid-range,0,20,7590.795,11600000.0,1361.3,4.0,0.9,0.167,-0.079
+Islamabad,Pir Sohawa,Cheap,2,17,5953.159,5200000.0,1197.9,1.824,0.294,-1.185,-0.383
+Islamabad,River Garden,Cheap,2,63,5840.99,5544000.0,952.9,2.333,0.143,-1.16,-0.275
+Islamabad,Shaheen Town,Mid-range,0,38,7084.1,7500000.0,1361.3,3.605,1.0,-0.432,-0.38
+Islamabad,Soan Garden,Mid-range,0,333,5911.232,13500000.0,1905.8,4.249,0.886,-0.216,0.617
+Islamabad,Swan Garden,Mid-range,0,19,5961.716,12500000.0,1633.5,4.105,0.842,-0.277,0.52
+Islamabad,Taramrri,Cheap,2,23,4965.917,5700000.0,1361.3,3.522,0.957,-1.482,0.104
+Islamabad,Tarlai,Cheap,2,22,4554.968,4350000.0,1089.0,3.364,1.0,-1.948,0.011
+Islamabad,Tarnol,Cheap,2,24,5621.742,6750000.0,1361.3,4.667,1.0,-1.04,0.01
+Islamabad,Thanda Pani,Cheap,2,19,4770.837,4000000.0,1089.0,2.895,1.0,-1.934,-0.176
+Islamabad,Zaraj Housing Scheme,Mid-range,0,46,6204.426,19000000.0,3008.35,4.239,0.783,0.241,0.866
+Karachi,Abul Hassan Isphani Road,Cheap,2,126,5667.233,5400000.0,1306.8,2.937,0.254,-1.253,-0.237
+Karachi,Airport,Mid-range,0,42,6342.133,10500000.0,1388.5,3.738,0.5,-0.323,0.206
+Karachi,Aisha Manzil,Mid-range,0,38,7388.084,9000000.0,1306.8,2.579,0.105,-0.153,-0.283
+Karachi,Amir Khusro,Premium,1,16,19355.825,61250000.0,2069.1,4.438,0.625,3.906,-0.382
+Karachi,Anda Mor Road,Mid-range,0,17,7409.994,8800000.0,1306.8,3.706,0.529,-0.17,-0.312
+Karachi,Azam Town,Mid-range,0,18,11595.822,11750000.0,1197.9,4.167,0.611,1.095,-0.98
+Karachi,Bahria Town Karachi,Mid-range,0,2147,6197.762,11400000.0,2178.0,2.943,0.605,-0.288,0.341
+Karachi,Baldia Town,Cheap,2,25,5154.296,5000000.0,871.2,3.96,0.96,-1.537,-0.112
+Karachi,Baloch Colony,Premium,1,18,10688.844,18000000.0,1973.8,3.667,0.389,1.36,-0.364
+Karachi,Bath Island,Premium,1,150,17338.964,46500000.0,2722.5,3.533,0.153,3.384,-0.429
+Karachi,Bin Qasim Town,Mid-range,0,192,6919.585,7000000.0,1306.8,4.443,0.932,-0.554,-0.401
+Karachi,Cantt,Premium,1,551,11858.168,39000000.0,3321.5,4.036,0.432,2.382,0.21
+Karachi,Civil Lines,Premium,1,110,15303.761,38750000.0,2423.0,3.3,0.045,2.926,-0.348
+Karachi,Clifton,Premium,1,822,13455.685,29000000.0,2286.9,3.31,0.142,2.349,-0.369
+Karachi,DHA Defence,Premium,1,3747,16156.121,39000000.0,2232.5,3.805,0.506,3.05,-0.458
+Karachi,Dastgir Colony,Mid-range,0,29,10629.5,14000000.0,1306.8,4.241,0.655,1.088,-0.612
+Karachi,Defence View Society,Premium,1,92,11847.472,16500000.0,1306.8,3.457,0.478,1.492,-0.676
+Karachi,Delhi Colony,Cheap,2,77,4005.018,4000000.0,980.1,2.377,0.026,-2.312,0.202
+Karachi,Diamond City,Cheap,2,16,6495.712,7000000.0,1048.15,3.625,0.812,-0.69,-0.264
+Karachi,Etawa Society,Mid-range,0,23,7836.639,16000000.0,2178.0,3.739,0.957,0.568,0.184
+Karachi,Falaknaz Presidency,Cheap,2,19,6313.668,6500000.0,1089.0,2.474,0.105,-0.828,-0.279
+Karachi,Fazaia Housing Scheme,Cheap,2,93,3284.292,5136000.0,1579.1,2.828,0.204,-2.482,0.889
+Karachi,Federal B Area,Mid-range,0,802,9612.916,13000000.0,1306.8,3.62,0.506,0.795,-0.471
+Karachi,Frere Town,Premium,1,88,13928.594,31000000.0,2232.5,3.068,0.0,2.492,-0.375
+Karachi,Gadap Town,Cheap,2,1516,5721.458,6500000.0,1306.8,3.391,0.753,-1.041,-0.067
+Karachi,Garden West,Cheap,2,155,5873.241,7000000.0,1197.9,2.574,0.019,-0.908,-0.047
+Karachi,Gizri,Cheap,2,82,5788.995,6650000.0,1089.0,2.646,0.037,-0.992,-0.068
+Karachi,Golimar,Mid-range,0,19,8164.558,6000000.0,844.0,2.947,0.579,-0.356,-0.917
+Karachi,Gulberg Town,Mid-range,0,92,9231.464,9000000.0,1306.8,3.772,0.522,0.328,-0.763
+Karachi,Gulistan-e-Jauhar,Mid-range,0,2934,7547.004,9500000.0,1579.1,3.416,0.336,-0.051,-0.273
+Karachi,Gulshan-e-Iqbal Town,Mid-range,0,2403,9730.552,12500000.0,1633.5,3.541,0.332,0.781,-0.538
+Karachi,Hill Park,Premium,1,33,15818.452,25000000.0,2069.1,3.697,0.394,2.545,-0.872
+Karachi,Jamshed Road,Mid-range,0,109,7379.121,8000000.0,1197.9,2.679,0.064,-0.277,-0.402
+Karachi,Jamshed Town,Premium,1,661,12643.386,20000000.0,1933.0,3.896,0.346,1.831,-0.618
+Karachi,Jinnah Avenue,Mid-range,0,109,6798.867,10700000.0,1742.4,2.945,0.101,-0.154,0.075
+Karachi,KDA Scheme 1,Premium,1,46,18981.357,50000000.0,2913.1,4.326,0.522,3.654,-0.55
+Karachi,Kamran Chowrangi,Mid-range,0,16,8280.594,11000000.0,1606.3,2.875,0.188,0.3,-0.322
+Karachi,Karachi Motorway,Cheap,2,21,5720.971,7500000.0,1334.0,2.81,0.81,-0.893,0.081
+Karachi,Khalid Bin Walid Road,Premium,1,89,12046.927,27500000.0,2423.0,3.427,0.067,2.055,-0.185
+Karachi,Korangi,Cheap,2,485,6625.79,5500000.0,1034.6,3.658,0.672,-0.896,-0.556
+Karachi,Korangi Road,Cheap,2,31,7330.874,5200000.0,871.2,3.419,0.613,-0.736,-0.832
+Karachi,Landhi,Mid-range,0,47,7153.44,7000000.0,1089.0,4.851,1.0,-0.482,-0.472
+Karachi,Liaquatabad,Cheap,2,190,7185.859,4000000.0,816.8,3.153,0.395,-1.05,-1.06
+Karachi,Lyari Town,Cheap,2,17,4420.724,3200000.0,871.2,2.588,0.059,-2.329,-0.241
+Karachi,M. A. Jinnah Road,Mid-range,0,33,6625.23,8500000.0,1334.0,2.606,0.0,-0.447,-0.106
+Karachi,Malir,Mid-range,0,764,8805.405,11750000.0,1306.8,4.166,0.848,0.501,-0.386
+Karachi,Malir Link To Super Highway,Mid-range,0,37,6050.419,10000000.0,1688.0,3.027,0.108,-0.475,0.257
+Karachi,Manzoor Colony,Mid-range,0,46,9464.313,8900000.0,1089.0,3.935,0.63,0.37,-0.829
+Karachi,Mehmoodabad,Cheap,2,144,6300.927,4000000.0,898.4,3.236,0.306,-1.334,-0.776
+Karachi,Muslimabad Society,Premium,1,16,16749.719,25750000.0,2191.6,3.562,0.438,2.699,-0.965
+Karachi,Naval Colony,Mid-range,0,17,11065.971,11000000.0,1306.8,4.471,0.941,0.926,-0.948
+Karachi,Naval Housing Scheme,Premium,1,21,27121.776,112500000.0,3811.5,4.857,0.619,5.261,-0.483
+Karachi,Navy Housing Scheme Karsaz,Premium,1,109,25171.09,105000000.0,4247.1,4.991,0.477,5.029,-0.393
+Karachi,Naya Nazimabad,Mid-range,0,50,7608.384,11900000.0,1306.8,3.62,1.0,0.199,-0.058
+Karachi,Nazimabad,Mid-range,0,544,7801.638,7500000.0,1334.0,3.379,0.287,-0.224,-0.588
+Karachi,New Karachi,Mid-range,0,241,8218.599,7300000.0,871.2,3.502,0.88,-0.139,-0.729
+Karachi,North Karachi,Mid-range,0,1713,8659.97,9500000.0,1306.8,3.837,0.625,0.246,-0.57
+Karachi,North Nazimabad,Mid-range,0,1583,8919.353,12500000.0,1606.3,3.677,0.418,0.593,-0.35
+Karachi,Northern Bypass,Cheap,2,38,3479.305,6642000.0,1715.2,3.0,0.447,-2.092,1.029
+Karachi,Orangi Town,Cheap,2,116,4718.249,4000000.0,1089.0,3.362,1.0,-1.958,-0.152
+Karachi,P & T Colony,Cheap,2,62,4878.573,6000000.0,1252.35,2.613,0.097,-1.467,0.195
+Karachi,Punjab Colony,Cheap,2,25,3796.864,4000000.0,1089.0,2.64,0.04,-2.427,0.317
+Karachi,Rashid Minhas Road,Mid-range,0,58,6502.041,8400000.0,1524.6,3.052,0.086,-0.5,-0.078
+Karachi,Saadi Road,Mid-range,0,41,6380.002,8500000.0,1442.9,3.073,0.512,-0.529,-0.025
+Karachi,Saddar Town,Cheap,2,123,6012.586,7000000.0,1197.9,2.764,0.065,-0.857,-0.097
+Karachi,Saima Luxury Homes,Mid-range,0,18,5878.9,10000000.0,1742.4,3.611,0.889,-0.538,0.319
+Karachi,Scheme 33,Mid-range,0,1484,7883.861,12800000.0,1334.0,3.752,0.639,0.351,-0.059
+Karachi,Scheme 45,Cheap,2,29,4059.231,6500000.0,1361.3,2.793,0.655,-1.782,0.674
+Karachi,Sea View Apartments,Premium,1,69,14353.781,40000000.0,3022.0,3.014,0.014,2.82,-0.177
+Karachi,Shadman 2,Mid-range,0,16,8552.725,6805000.0,1116.25,3.062,0.375,-0.126,-0.887
+Karachi,Shah Faisal Town,Mid-range,0,133,7477.029,8000000.0,1225.1,4.045,0.639,-0.249,-0.43
+Karachi,Shaheed Millat Road,Premium,1,96,13232.705,27500000.0,2178.0,3.188,0.115,2.258,-0.388
+Karachi,Shahra-e-Faisal,Mid-range,0,138,8464.913,8750000.0,1306.8,3.377,0.42,0.112,-0.605
+Karachi,Sindh Industrial Trading Estate (SITE),Mid-range,0,18,10151.083,9000000.0,1034.55,4.556,0.889,0.533,-0.968
+Karachi,Suparco Road,Cheap,2,18,5899.622,5900000.0,1238.75,2.889,0.333,-1.075,-0.233
+Karachi,Super Highway,Cheap,2,20,5363.155,7000000.0,1306.8,3.65,0.8,-1.104,0.149
+Karachi,Tariq Road,Mid-range,0,34,9000.235,9500000.0,1334.0,2.706,0.088,0.329,-0.653
+Karachi,University Road,Cheap,2,149,5899.346,8000000.0,1388.5,3.094,0.134,-0.76,0.082
+Lahore,Aashiana Road,Cheap,2,66,5646.477,4000000.0,816.8,2.909,0.97,-1.57,-0.539
+Lahore,Abdalians Cooperative Housing Society,Premium,1,59,8772.541,42500000.0,5445.0,4.949,1.0,1.82,0.949
+Lahore,Airline Housing Society,Mid-range,0,32,7283.994,21650000.0,2722.5,4.75,0.969,0.722,0.654
+Lahore,Airport Road,Mid-range,0,27,6745.496,11000000.0,1633.5,3.519,1.0,-0.142,0.121
+Lahore,Al Faisal Town,Mid-range,0,35,7098.266,7200000.0,898.4,3.8,1.0,-0.47,-0.427
+Lahore,Al Hafeez Gardens,Cheap,2,39,6549.241,7500000.0,1089.0,3.282,1.0,-0.601,-0.211
+Lahore,Al Hamad Colony,Mid-range,0,25,6901.944,7200000.0,952.9,3.36,0.88,-0.53,-0.366
+Lahore,Al Jalil Garden,Cheap,2,19,5753.353,4900000.0,816.8,3.263,1.0,-1.32,-0.37
+Lahore,Al Rehman Garden,Cheap,2,421,6308.645,7700000.0,1361.3,3.618,0.995,-0.655,-0.103
+Lahore,Al-Hafiz Town,Mid-range,0,16,7268.112,6250000.0,816.8,2.75,1.0,-0.565,-0.624
+Lahore,Al-Hamad Colony (AIT),Mid-range,0,27,7482.489,6800000.0,816.8,3.148,0.926,-0.415,-0.599
+Lahore,Al-Kabir Town,Cheap,2,78,6577.109,5812500.0,816.8,2.692,0.808,-0.855,-0.483
+Lahore,Alfalah Town,Mid-range,0,41,6629.988,9000000.0,1361.3,3.927,1.0,-0.387,-0.049
+Lahore,Ali Alam Garden,Cheap,2,16,6472.2,7400000.0,1157.1,3.625,1.0,-0.641,-0.199
+Lahore,Ali View Park,Mid-range,0,20,7827.005,12400000.0,1361.3,3.5,1.0,0.302,-0.076
+Lahore,Allama Iqbal Town,Mid-range,0,795,8472.034,17500000.0,2722.5,4.306,0.972,0.829,0.108
+Lahore,Architects Engineers Housing Society,Mid-range,0,107,6930.339,19500000.0,2722.5,4.972,1.0,0.507,0.654
+Lahore,Ashiana-e-Quaid Housing Scheme,Cheap,2,18,4623.661,2625000.0,544.5,2.111,0.944,-2.437,-0.543
+Lahore,Askari,Mid-range,0,564,7099.787,22000000.0,2722.5,3.732,0.585,0.684,0.726
+Lahore,Audit & Accounts Housing Society,Mid-range,0,41,5535.715,12500000.0,2178.0,4.22,1.0,-0.437,0.68
+Lahore,Awan Town,Mid-range,0,40,6759.745,11500000.0,1429.35,4.2,1.0,-0.092,0.162
+Lahore,Azam Gardens,Mid-range,0,23,7416.17,14000000.0,1905.8,4.087,1.0,0.311,0.165
+Lahore,BOR - Board of Revenue Housing Society,Mid-range,0,79,9121.729,9500000.0,1089.0,3.848,1.0,0.358,-0.682
+Lahore,Badami Bagh,Mid-range,0,16,6483.775,9200000.0,1361.3,4.312,1.0,-0.412,0.022
+Lahore,Bagarian,Cheap,2,17,4924.053,3900000.0,816.8,3.353,0.941,-1.892,-0.27
+Lahore,Baghbanpura,Mid-range,0,78,6938.242,7000000.0,1089.0,3.962,0.987,-0.548,-0.406
+Lahore,Bahria Nasheman,Mid-range,0,53,6177.4,9100000.0,1361.3,3.34,1.0,-0.528,0.115
+Lahore,Bahria Orchard,Mid-range,0,128,5133.988,19900000.0,5445.0,3.891,0.977,-0.12,1.322
+Lahore,Bahria Town,Mid-range,0,2234,7518.366,17500000.0,2722.5,4.17,0.932,0.571,0.366
+Lahore,Band Road,Cheap,2,34,6707.921,5500000.0,844.0,3.941,1.0,-0.87,-0.582
+Lahore,Bankers Co-operative Housing Society,Mid-range,0,56,7943.688,13000000.0,1633.5,3.696,1.0,0.383,-0.06
+Lahore,Bedian Road,Cheap,2,89,6026.198,6650000.0,1361.3,3.236,0.989,-0.905,-0.155
+Lahore,Bismillah Housing Scheme,Mid-range,0,89,6707.68,8000000.0,1361.3,3.708,1.0,-0.483,-0.196
+Lahore,Canal Bank Housing Scheme,Mid-range,0,132,8208.587,10500000.0,1361.3,3.674,1.0,0.233,-0.351
+Lahore,Canal Burg,Mid-range,0,16,7429.606,17000000.0,2722.5,4.312,1.0,0.516,0.362
+Lahore,Canal Fort II,Cheap,2,29,5525.003,5500000.0,1089.0,3.172,1.0,-1.289,-0.164
+Lahore,Canal Garden,Mid-range,0,160,6910.282,10200000.0,1361.3,3.944,0.988,-0.168,-0.009
+Lahore,Canal View,Mid-range,0,74,6496.047,36000000.0,5445.0,4.865,1.0,1.0,1.426
+Lahore,Cantt,Mid-range,0,409,8435.799,13000000.0,1905.8,3.961,0.983,0.513,-0.189
+Lahore,Cavalry Ground,Mid-range,0,123,9053.28,20000000.0,2722.5,4.366,1.0,1.11,0.103
+Lahore,Central Park Housing Scheme,Mid-range,0,105,5401.733,13500000.0,2722.5,4.41,1.0,-0.411,0.812
+Lahore,Chah Miran,Mid-range,0,15,8431.767,7000000.0,952.9,4.067,1.0,-0.127,-0.827
+Lahore,China Scheme,Cheap,2,19,5795.874,6500000.0,952.9,3.474,1.0,-1.013,-0.095
+Lahore,Chungi Amar Sadhu,Cheap,2,54,5260.954,4500000.0,816.8,3.241,1.0,-1.602,-0.265
+Lahore,Clifton Colony,Mid-range,0,34,7808.965,7750000.0,816.8,3.588,1.0,-0.188,-0.557
+Lahore,College Road,Mid-range,0,75,7177.565,9500000.0,1361.3,3.573,1.0,-0.16,-0.164
+Lahore,DHA 11 Rahbar,Mid-range,0,191,8489.092,12100000.0,1361.3,3.267,1.0,0.452,-0.277
+Lahore,DHA Defence,Premium,1,3913,9684.472,41000000.0,5445.0,4.724,0.989,1.996,0.698
+Lahore,Daroghewala,Cheap,2,64,5648.088,7000000.0,1361.3,3.781,1.0,-0.992,0.038
+Lahore,Defence Road,Mid-range,0,103,8013.561,12000000.0,1361.3,3.612,0.932,0.319,-0.161
+Lahore,Dharampura,Mid-range,0,20,8836.925,8500000.0,1361.3,4.55,1.0,0.175,-0.728
+Lahore,Divine Gardens,Mid-range,0,132,7230.899,17500000.0,2722.5,3.788,1.0,0.487,0.45
+Lahore,Dream Avenue Lahore,Mid-range,0,35,7395.411,8500000.0,1089.0,3.429,1.0,-0.21,-0.344
+Lahore,EME Society,Premium,1,150,9195.764,45000000.0,5445.0,4.9,1.0,1.981,0.906
+Lahore,Eden,Mid-range,0,284,6456.077,10800000.0,1837.7,3.613,0.993,-0.256,0.197
+Lahore,Eden Avenue Extension,Mid-range,0,15,7314.387,20000000.0,2722.5,3.533,1.0,0.65,0.563
+Lahore,Faisal Town,Mid-range,0,156,8653.147,22500000.0,2722.5,4.321,0.968,1.134,0.322
+Lahore,Fateh Garh,Mid-range,0,58,7649.674,6500000.0,952.9,3.724,1.0,-0.414,-0.694
+Lahore,Fazaia Housing Scheme,Mid-range,0,17,5749.153,16000000.0,2722.5,4.412,1.0,-0.101,0.853
+Lahore,Ferozepur Road,Cheap,2,115,6445.652,5800000.0,952.9,3.148,0.974,-0.901,-0.442
+Lahore,Formanites Housing Scheme,Mid-range,0,37,6635.046,9800000.0,1361.3,3.405,1.0,-0.297,0.037
+Lahore,GT Road,Cheap,2,122,5919.857,6900000.0,1089.0,3.361,0.975,-0.906,-0.079
+Lahore,Gajju Matah,Cheap,2,22,5889.323,6000000.0,1089.0,3.227,1.0,-1.061,-0.212
+Lahore,Garden Town,Premium,1,166,8880.046,42250000.0,5445.0,4.633,0.988,1.84,0.917
+Lahore,Garhi Shahu,Mid-range,0,33,8276.609,12000000.0,1361.3,5.0,0.97,0.389,-0.231
+Lahore,Garrison Homes,Cheap,2,22,6227.395,6000000.0,1020.95,3.227,1.0,-0.94,-0.332
+Lahore,Ghous Garden,Cheap,2,60,5302.843,5200000.0,952.9,3.267,1.0,-1.435,-0.133
+Lahore,Gosha-e-Ahbab,Mid-range,0,25,7659.14,6500000.0,898.4,3.4,1.0,-0.411,-0.696
+Lahore,Government Employees Cooperative Housing Society (GECHS),Premium,1,18,7275.194,39250000.0,5445.0,5.333,1.0,1.334,1.271
+Lahore,Green Cap Housing Society,Cheap,2,56,5632.7,6000000.0,1089.0,3.375,1.0,-1.157,-0.115
+Lahore,Green City,Mid-range,0,35,8179.474,21000000.0,2586.4,3.771,1.0,0.941,0.372
+Lahore,Green Town,Cheap,2,64,6270.602,5500000.0,912.05,3.219,1.0,-1.015,-0.437
+Lahore,Gulberg,Premium,1,395,10293.29,40000000.0,4083.8,4.613,0.901,2.103,0.541
+Lahore,Gulshan-e-Lahore,Mid-range,0,50,7970.356,12050000.0,1361.3,4.12,1.0,0.312,-0.145
+Lahore,Gulshan-e-Ravi,Mid-range,0,245,9881.951,16000000.0,1633.5,4.118,0.984,1.069,-0.317
+Lahore,HBFC Housing Society,Mid-range,0,18,6263.206,35200000.0,5445.0,5.0,1.0,0.898,1.482
+Lahore,Habibullah Road,Premium,1,25,11059.456,20000000.0,1905.8,4.2,1.0,1.542,-0.329
+Lahore,Hajvery Housing Scheme,Mid-range,0,21,5810.024,13500000.0,2722.5,3.571,1.0,-0.253,0.655
+Lahore,Hamza Town,Cheap,2,31,4433.435,3900000.0,816.8,2.452,1.0,-2.119,-0.043
+Lahore,Harbanspura,Mid-range,0,196,6946.605,7000000.0,1089.0,3.469,1.0,-0.545,-0.409
+Lahore,Harbanspura Road,Cheap,2,60,6329.258,7750000.0,1361.3,3.45,0.983,-0.641,-0.103
+Lahore,Hassan Town,Mid-range,0,40,7301.252,7500000.0,1089.0,3.85,1.0,-0.367,-0.445
+Lahore,Highcourt Society,Mid-range,0,19,6511.368,8000000.0,1089.0,3.421,1.0,-0.547,-0.131
+Lahore,IEP Engineers Town,Mid-range,0,22,5485.695,20750000.0,4083.75,5.727,1.0,0.066,1.222
+Lahore,Ichhra,Mid-range,0,78,8399.785,8350000.0,1089.0,3.949,0.885,0.047,-0.637
+Lahore,Iqbal Avenue,Mid-range,0,47,7366.166,27000000.0,5445.0,4.872,1.0,0.975,0.858
+Lahore,Iqbal Park,Mid-range,0,39,8237.723,12300000.0,1361.3,3.282,1.0,0.404,-0.195
+Lahore,Islam Nagar,Mid-range,0,21,9193.771,9500000.0,1089.0,3.476,1.0,0.375,-0.699
+Lahore,Islamia Park,Mid-range,0,22,8325.291,13000000.0,1415.75,4.864,1.0,0.484,-0.161
+Lahore,Islampura,Mid-range,0,85,10575.429,12000000.0,1089.0,4.129,0.941,0.918,-0.76
+Lahore,Ittehad Colony,Mid-range,0,15,8530.133,8000000.0,816.8,3.467,1.0,0.036,-0.714
+Lahore,Ittifaq Town,Mid-range,0,20,6497.865,10750000.0,1361.3,4.75,1.0,-0.247,0.178
+Lahore,Izmir Town,Mid-range,0,87,7406.516,21500000.0,2722.5,4.69,0.977,0.751,0.611
+Lahore,Jail Road,Mid-range,0,15,9715.787,17500000.0,2994.8,4.4,0.733,1.125,-0.187
+Lahore,Johar Town,Mid-range,0,1431,8836.438,15500000.0,1361.3,4.245,0.959,0.795,-0.108
+Lahore,Jubilee Town,Mid-range,0,162,7624.737,10500000.0,1361.3,4.093,0.994,0.074,-0.192
+Lahore,Judicial Colony,Mid-range,0,33,6743.979,19000000.0,3267.0,4.333,1.0,0.421,0.686
+Lahore,Kahna,Cheap,2,34,4848.45,4500000.0,816.8,2.971,1.0,-1.778,-0.089
+Lahore,Kamahan Road,Cheap,2,22,5004.886,4500000.0,816.8,2.909,1.0,-1.709,-0.157
+Lahore,Khayaban-e-Amin,Cheap,2,65,5235.989,6700000.0,1361.3,3.138,0.985,-1.201,0.156
+Lahore,Kot Lakhpat,Cheap,2,24,6444.183,7500000.0,1361.3,4.5,1.0,-0.636,-0.176
+Lahore,LDA Avenue,Mid-range,0,16,6131.369,17000000.0,2722.5,4.562,1.0,0.101,0.776
+Lahore,Lahore Garden Housing Scheme,Cheap,2,35,5293.637,7200000.0,1361.3,3.886,1.0,-1.103,0.207
+Lahore,Lahore Medical Housing Society,Mid-range,0,127,7274.887,9200000.0,1361.3,3.591,1.0,-0.164,-0.227
+Lahore,Lahore Motorway City,Cheap,2,16,4156.044,6350000.0,1361.3,3.375,0.938,-1.755,0.599
+Lahore,Lake City,Mid-range,0,188,7250.274,16250000.0,2722.5,4.043,1.0,0.416,0.368
+Lahore,Lalazaar Garden,Mid-range,0,82,8383.926,6600000.0,816.8,3.061,0.988,-0.2,-0.876
+Lahore,Lalazar,Mid-range,0,73,8043.73,7000000.0,816.8,3.041,1.0,-0.229,-0.726
+Lahore,Lawrence Road,Premium,1,20,10995.135,26000000.0,2450.25,4.3,0.85,1.8,-0.046
+Lahore,Madina Colony,Mid-range,0,20,7096.69,7650000.0,1361.3,3.95,1.0,-0.408,-0.363
+Lahore,Main Canal Bank Road,Mid-range,0,90,7022.916,11350000.0,1361.3,3.667,0.867,-0.023,0.066
+Lahore,Manawan,Cheap,2,46,5340.43,4500000.0,816.8,2.63,1.0,-1.569,-0.297
+Lahore,Mansoorah,Mid-range,0,33,7100.715,9500000.0,1361.3,3.909,1.0,-0.183,-0.141
+Lahore,Marghzar Officers Colony,Mid-range,0,147,6279.779,13000000.0,2722.5,4.082,1.0,-0.124,0.448
+Lahore,Mateen Avenue,Mid-range,0,22,6829.218,8350000.0,1089.0,3.364,1.0,-0.4,-0.19
+Lahore,Mehar Fayaz Colony,Cheap,2,19,6767.268,6900000.0,816.8,3.263,1.0,-0.617,-0.367
+Lahore,Military Accounts Housing Society,Mid-range,0,200,7303.162,12000000.0,1633.5,4.055,1.0,0.119,0.039
+Lahore,Model Town,Premium,1,416,9526.819,47500000.0,5445.0,4.721,0.969,2.113,0.886
+Lahore,Mozang,Mid-range,0,21,9024.343,12000000.0,1361.3,4.048,0.905,0.576,-0.418
+Lahore,Mughalpura,Mid-range,0,88,7234.572,8000000.0,1361.3,3.795,1.0,-0.32,-0.359
+Lahore,Multan Road,Mid-range,0,144,7183.797,6500000.0,952.9,3.5,0.944,-0.549,-0.558
+Lahore,Muslim Town,Mid-range,0,29,8410.5,17500000.0,1769.6,4.69,0.862,0.813,0.124
+Lahore,Mustafa Town,Mid-range,0,39,8580.818,17500000.0,1905.8,4.0,0.974,0.856,0.081
+Lahore,NFC 1,Mid-range,0,66,7156.606,32250000.0,5445.0,5.379,0.985,1.096,1.104
+Lahore,Nasheman-e-Iqbal,Mid-range,0,91,6472.319,17500000.0,2722.5,4.571,1.0,0.248,0.689
+Lahore,Nawab Town,Mid-range,0,42,6540.714,12650000.0,2041.9,4.381,1.0,-0.065,0.332
+Lahore,New Chauburji Park,Premium,1,25,9794.068,24000000.0,2722.5,4.76,1.0,1.468,0.121
+Lahore,New Muslim Town,Premium,1,40,8669.86,70000000.0,10890.0,5.8,0.975,2.31,1.489
+Lahore,New Super Town,Mid-range,0,25,9963.408,13500000.0,1361.3,3.52,1.0,0.911,-0.51
+Lahore,Nishat Colony,Cheap,2,39,5786.672,4800000.0,816.8,2.897,1.0,-1.329,-0.404
+Lahore,Nishtar Colony,Cheap,2,109,6605.172,5500000.0,816.8,3.615,1.0,-0.903,-0.549
+Lahore,OPF Housing Scheme,Mid-range,0,47,6763.509,21500000.0,2722.5,4.936,0.979,0.555,0.807
+Lahore,PCSIR Housing Scheme,Premium,1,96,9042.991,38000000.0,5036.65,4.865,0.99,1.77,0.768
+Lahore,PCSIR Staff Colony,Mid-range,0,20,5968.93,18000000.0,4356.0,5.2,1.0,0.102,0.893
+Lahore,PIA Housing Scheme,Mid-range,0,160,7308.152,24000000.0,2722.5,5.031,0.994,0.836,0.753
+Lahore,Pak Arab Housing Society,Mid-range,0,231,8815.103,13000000.0,1361.3,3.775,1.0,0.608,-0.284
+Lahore,Palm Villas,Cheap,2,17,6218.394,6750000.0,816.8,2.824,0.824,-0.822,-0.207
+Lahore,Paragon City,Mid-range,0,371,7582.523,12000000.0,1497.4,3.617,0.984,0.2,-0.042
+Lahore,Park View Villas,Mid-range,0,67,7416.052,10500000.0,1361.3,3.507,1.0,0.014,-0.132
+Lahore,Peco Road,Cheap,2,20,6643.035,7350000.0,1361.3,3.75,1.0,-0.592,-0.262
+Lahore,Prime Homes 1,Cheap,2,17,6332.724,6500000.0,1089.0,3.118,1.0,-0.822,-0.286
+Lahore,Punjab Coop Housing Society,Mid-range,0,153,7136.689,17200000.0,2722.5,3.876,0.935,0.441,0.461
+Lahore,Punjab Govt Employees Society,Mid-range,0,150,7342.614,23000000.0,2722.5,4.927,1.0,0.802,0.699
+Lahore,Punjab Govt Servant Society,Cheap,2,33,5175.779,9100000.0,1905.8,2.788,1.0,-0.91,0.497
+Lahore,Punjab Small Industries Colony,Mid-range,0,46,6834.513,10450000.0,1905.8,3.674,1.0,-0.167,0.04
+Lahore,Punjab University Employees Society,Mid-range,0,46,7947.728,11800000.0,1361.3,4.217,1.0,0.284,-0.161
+Lahore,Raiwind Road,Mid-range,0,75,6149.245,9500000.0,1361.3,3.533,0.813,-0.493,0.169
+Lahore,Rasool Park,Mid-range,0,28,9549.271,14000000.0,1361.3,4.143,1.0,0.857,-0.38
+Lahore,Rehan Garden,Cheap,2,17,5201.265,5500000.0,1143.5,3.471,1.0,-1.419,-0.033
+Lahore,Rehmanpura (Ferozpur Road),Mid-range,0,27,10368.496,12500000.0,1089.0,4.185,1.0,0.918,-0.675
+Lahore,Revenue Society,Mid-range,0,84,7629.346,23250000.0,2722.5,4.512,1.0,0.896,0.628
+Lahore,Rizwan Garden Scheme,Mid-range,0,24,6698.129,9000000.0,1429.35,3.917,1.0,-0.365,-0.071
+Lahore,Rustam Park,Mid-range,0,15,8600.427,6000000.0,680.6,3.467,1.0,-0.244,-1.029
+Lahore,Sabzazar Scheme,Mid-range,0,345,8484.441,12000000.0,1361.3,3.942,1.0,0.443,-0.284
+Lahore,Saiden Shah Colony,Mid-range,0,16,9373.825,6850000.0,952.9,4.75,1.0,0.079,-1.078
+Lahore,Sajid Garden,Mid-range,0,22,7662.268,9000000.0,1361.3,3.818,1.0,-0.074,-0.361
+Lahore,Salamatpura,Cheap,2,28,5621.9,5500000.0,1089.0,3.0,1.0,-1.251,-0.201
+Lahore,Samanabad,Mid-range,0,385,8747.727,11500000.0,1361.3,4.031,0.987,0.465,-0.394
+Lahore,Sami Town,Mid-range,0,24,6896.921,10000000.0,1361.3,4.167,1.0,-0.193,-0.025
+Lahore,Sanda,Mid-range,0,37,7964.386,9000000.0,1361.3,4.054,1.0,0.009,-0.445
+Lahore,Sant Nagar,Mid-range,0,22,10074.359,10250000.0,1020.95,3.773,1.0,0.651,-0.818
+Lahore,Shadab Garden,Cheap,2,62,6443.54,7500000.0,1361.3,3.5,1.0,-0.637,-0.175
+Lahore,Shadbagh,Mid-range,0,71,9146.573,12000000.0,1361.3,3.789,1.0,0.605,-0.447
+Lahore,Shadman 1,Premium,1,23,10397.67,50000000.0,5445.0,4.913,0.739,2.355,0.75
+Lahore,Shah Jamal,Mid-range,0,62,9522.092,15750000.0,1361.3,4.226,0.871,0.972,-0.253
+Lahore,Shah Kamal Road,Mid-range,0,17,8174.894,6000000.0,816.8,3.765,1.0,-0.353,-0.92
+Lahore,Shahdara,Cheap,2,89,5201.175,5950000.0,1361.3,3.461,1.0,-1.338,0.048
+Lahore,Shalimar Housing Scheme,Mid-range,0,18,7344.944,7900000.0,1225.15,3.778,1.0,-0.3,-0.405
+Lahore,Shalimar Link Road,Mid-range,0,29,8001.997,10000000.0,1361.3,3.931,0.931,0.128,-0.346
+Lahore,Shalimar Town,Cheap,2,26,6095.354,6150000.0,1089.0,3.846,0.962,-0.961,-0.26
+Lahore,Sham Nagar,Mid-range,0,26,9098.546,9650000.0,952.9,4.462,1.0,0.369,-0.66
+Lahore,Shama Road,Mid-range,0,18,9229.4,6100000.0,544.5,3.944,0.889,-0.074,-1.164
+Lahore,Sheraz Town,Cheap,2,26,6526.638,4800000.0,816.8,3.115,1.0,-1.069,-0.664
+Lahore,Shershah Colony - Raiwind Road,Cheap,2,82,7157.357,6100000.0,816.8,2.866,0.988,-0.623,-0.616
+Lahore,Shoukat Town,Mid-range,0,20,7783.85,7100000.0,1020.95,3.7,1.0,-0.285,-0.64
+Lahore,State Life Housing Society,Mid-range,0,558,7301.066,22400000.0,2722.5,4.179,1.0,0.763,0.684
+Lahore,Sui Gas Housing Society,Premium,1,49,7455.835,40500000.0,5445.0,5.041,0.959,1.419,1.25
+Lahore,Sukh Chayn Gardens,Mid-range,0,42,7662.693,22500000.0,2722.5,5.071,0.976,0.872,0.584
+Lahore,Sunfort Gardens,Mid-range,0,19,8812.258,13000000.0,1361.3,3.789,1.0,0.607,-0.284
+Lahore,Super Town,Mid-range,0,28,10225.811,13500000.0,1089.0,3.25,1.0,0.967,-0.566
+Lahore,T & T Aabpara Housing Society,Mid-range,0,24,5703.733,10750000.0,1633.5,3.833,1.0,-0.528,0.459
+Lahore,TECH Society,Premium,1,18,11558.117,91000000.0,8712.0,5.333,1.0,3.201,1.139
+Lahore,Taj Bagh Scheme,Mid-range,0,78,7133.321,11500000.0,1565.45,3.923,1.0,0.024,0.046
+Lahore,Tajpura,Cheap,2,133,6545.802,5000000.0,816.8,3.195,1.0,-1.021,-0.628
+Lahore,Tariq Gardens,Premium,1,126,9380.62,22500000.0,2722.5,4.571,1.0,1.308,0.148
+Lahore,Thokar Niaz Baig,Cheap,2,27,5843.756,8500000.0,1361.3,4.185,0.889,-0.718,0.165
+Lahore,Township,Mid-range,0,313,7174.79,12000000.0,1361.3,3.974,1.0,0.081,0.078
+Lahore,UET Housing Society,Mid-range,0,32,5946.15,19250000.0,2722.5,5.219,1.0,0.163,0.971
+Lahore,Upper Mall,Premium,1,32,10173.975,35000000.0,5145.55,4.781,0.969,1.94,0.429
+Lahore,Valencia Housing Society,Mid-range,0,276,7318.584,27000000.0,5445.0,4.844,0.996,0.961,0.872
+Lahore,Wahdat Road,Mid-range,0,30,8693.14,7600000.0,884.85,4.067,1.0,0.024,-0.808
+Lahore,Walled City,Mid-range,0,15,8411.813,8500000.0,871.2,4.933,1.0,0.068,-0.622
+Lahore,Walton Road,Mid-range,0,99,7686.998,8000000.0,952.9,3.525,0.99,-0.189,-0.49
+Lahore,Wapda Town,Mid-range,0,597,7961.568,21000000.0,2722.5,4.638,1.0,0.883,0.431
+Lahore,Wassanpura,Mid-range,0,16,9917.894,11500000.0,1157.05,4.125,1.0,0.736,-0.665
+Lahore,Zaheer Villas,Mid-range,0,21,7187.029,7800000.0,1089.0,3.238,1.0,-0.36,-0.371
+Lahore,Zaitoon - New Lahore City,Cheap,2,22,6136.782,7550000.0,1361.3,3.136,1.0,-0.735,-0.063
+Rawalpindi,Adiala Road,Cheap,2,610,4156.8,5850000.0,1361.3,3.231,0.997,-1.839,0.514
+Rawalpindi,Afshan Colony,Mid-range,0,68,6429.631,12250000.0,1769.65,4.368,1.0,-0.135,0.336
+Rawalpindi,Airport Housing Society,Cheap,2,343,5440.161,9000000.0,1633.5,4.105,1.0,-0.814,0.378
+Rawalpindi,Allahabad Road,Cheap,2,37,5798.1,7500000.0,1361.3,3.541,1.0,-0.864,0.052
+Rawalpindi,Asghar Mall Road,Premium,1,16,10913.319,17000000.0,1497.4,4.688,0.75,1.346,-0.468
+Rawalpindi,Askari 13,Premium,1,23,9278.335,26000000.0,2722.5,4.174,1.0,1.434,0.321
+Rawalpindi,Askari 14,Mid-range,0,127,6086.041,18000000.0,2722.5,3.654,0.598,0.144,0.851
+Rawalpindi,Askari 7,Mid-range,0,27,6158.011,16000000.0,2722.5,3.185,0.259,0.048,0.704
+Rawalpindi,Ayub Colony,Mid-range,0,16,6562.231,9822500.0,1361.3,4.312,1.0,-0.319,0.064
+Rawalpindi,Bahria Town Rawalpindi,Mid-range,0,2709,6906.715,16000000.0,2286.9,4.082,0.761,0.295,0.457
+Rawalpindi,Caltex Road,Mid-range,0,22,6241.505,9750000.0,1442.95,3.773,0.955,-0.434,0.164
+Rawalpindi,Capital Smart City,Mid-range,0,18,7216.667,11050000.0,1361.3,3.778,1.0,0.008,-0.02
+Rawalpindi,Chaklala Scheme,Mid-range,0,182,6763.099,16000000.0,2722.5,4.72,0.973,0.25,0.502
+Rawalpindi,Chakra,Cheap,2,25,3779.908,4500000.0,1361.3,3.32,1.0,-2.315,0.449
+Rawalpindi,Chakra Road,Cheap,2,49,3699.951,4500000.0,1197.9,2.939,1.0,-2.361,0.495
+Rawalpindi,Chakri Road,Cheap,2,98,3856.037,5000000.0,1361.3,3.398,0.99,-2.163,0.514
+Rawalpindi,Defence Road,Cheap,2,65,4971.969,7500000.0,1361.3,3.369,0.985,-1.196,0.384
+Rawalpindi,Dhamyal Road,Cheap,2,43,4445.549,4200000.0,1361.3,3.488,1.0,-2.036,0.027
+Rawalpindi,Dhok Kashmirian,Mid-range,0,35,9192.174,12000000.0,1361.3,4.314,1.0,0.616,-0.457
+Rawalpindi,Dhok Paracha,Mid-range,0,31,10262.535,14000000.0,1361.3,4.387,1.0,1.012,-0.536
+Rawalpindi,Dhok Sayedan Road,Cheap,2,68,3970.603,3900000.0,1225.1,3.632,1.0,-2.357,0.195
+Rawalpindi,Dhoke Syedan,Cheap,2,45,4335.604,3500000.0,816.8,3.467,1.0,-2.279,-0.107
+Rawalpindi,Faisal Colony,Mid-range,0,15,6068.693,12000000.0,2178.0,4.867,1.0,-0.281,0.439
+Rawalpindi,GT Road,Mid-range,0,16,6262.369,12250000.0,2109.95,4.75,0.812,-0.192,0.393
+Rawalpindi,Girja Road,Cheap,2,46,3204.887,3450000.0,1293.2,3.435,1.0,-2.946,0.531
+Rawalpindi,Gulistan Colony,Cheap,2,54,5208.615,10000000.0,2123.55,4.241,0.963,-0.799,0.581
+Rawalpindi,Gulraiz Housing Scheme,Mid-range,0,324,6645.745,14000000.0,2586.4,4.759,0.981,0.074,0.402
+Rawalpindi,Gulshan Abad,Cheap,2,198,4291.236,13500000.0,2722.5,4.727,1.0,-0.907,1.309
+Rawalpindi,Gulshan-e-Iqbal,Cheap,2,21,3495.329,5350000.0,1905.8,3.476,1.0,-2.306,0.796
+Rawalpindi,Gulzar-e-Quaid Housing Society,Cheap,2,66,5602.553,10000000.0,1633.5,3.894,1.0,-0.641,0.423
+Rawalpindi,Harley Street,Mid-range,0,21,6554.19,15000000.0,1633.5,5.0,1.0,0.116,0.503
+Rawalpindi,High Court Road,Mid-range,0,16,5616.062,12250000.0,2314.15,3.938,0.938,-0.427,0.628
+Rawalpindi,Islamabad Highway,Cheap,2,95,4771.388,5500000.0,1225.1,3.032,1.0,-1.605,0.153
+Rawalpindi,Janjua Town,Cheap,2,17,3745.518,5000000.0,1361.3,2.529,1.0,-2.226,0.577
+Rawalpindi,KRL Road,Mid-range,0,24,6848.733,8750000.0,1361.3,4.333,1.0,-0.346,-0.148
+Rawalpindi,Khayaban-e-Sir Syed,Mid-range,0,77,10550.962,12000000.0,1361.3,4.714,1.0,0.913,-0.755
+Rawalpindi,Khurram Colony,Mid-range,0,23,8624.274,8000000.0,816.8,3.87,1.0,0.059,-0.738
+Rawalpindi,Kurri Road,Mid-range,0,25,7077.76,7000000.0,1089.0,4.08,1.0,-0.505,-0.449
+Rawalpindi,Lalazar,Mid-range,0,53,5250.672,14000000.0,2450.3,4.151,0.981,-0.434,0.911
+Rawalpindi,Mangral Town,Mid-range,0,22,6454.782,8250000.0,1361.3,3.909,1.0,-0.534,-0.081
+Rawalpindi,Media Town,Mid-range,0,165,7571.517,23000000.0,3267.0,5.618,1.0,0.868,0.633
+Rawalpindi,Misryal Road,Cheap,2,162,4777.172,6000000.0,1361.3,3.741,0.969,-1.513,0.24
+Rawalpindi,Morgah,Cheap,2,21,4937.39,7500000.0,1633.5,3.667,1.0,-1.211,0.399
+Rawalpindi,Munawar Colony,Cheap,2,15,4039.733,8500000.0,2314.1,3.467,1.0,-1.515,0.962
+Rawalpindi,Muslim Town,Mid-range,0,67,8612.782,9000000.0,1361.3,4.493,1.0,0.178,-0.614
+Rawalpindi,New Lalazar,Mid-range,0,39,6294.313,14500000.0,2722.5,4.744,1.0,-0.007,0.556
+Rawalpindi,People Colony,Cheap,2,16,4428.781,5000000.0,1361.3,4.312,1.0,-1.864,0.215
+Rawalpindi,Peshawar Road,Mid-range,0,122,6710.9,11500000.0,1633.5,4.434,0.992,-0.108,0.178
+Rawalpindi,Quaid-e-Azam Colony,Cheap,2,19,3847.7,4800000.0,1361.3,3.263,1.0,-2.21,0.477
+Rawalpindi,Rail View Housing Society,Cheap,2,31,4851.806,5800000.0,1089.0,2.968,1.0,-1.514,0.172
+Rawalpindi,Range Road,Mid-range,0,134,6529.579,10500000.0,1633.5,4.224,1.0,-0.261,0.143
+Rawalpindi,Saddar,Mid-range,0,15,8448.107,15000000.0,1796.9,4.2,0.8,0.664,-0.045
+Rawalpindi,Sadiqa Abad,Mid-range,0,22,8373.286,8750000.0,1170.65,4.136,0.955,0.088,-0.582
+Rawalpindi,Sadiqabad,Mid-range,0,53,7480.479,7500000.0,1225.1,4.245,0.981,-0.314,-0.498
+Rawalpindi,Saidpur Road,Premium,1,18,10012.056,21000000.0,2423.05,5.722,0.944,1.378,-0.064
+Rawalpindi,Samarzar Housing Society,Cheap,2,71,3244.087,4500000.0,1361.3,2.577,1.0,-2.645,0.779
+Rawalpindi,Satellite Town,Premium,1,191,13474.416,25000000.0,1905.8,5.0,0.963,2.199,-0.525
+Rawalpindi,Shakrial,Cheap,2,19,6804.742,6000000.0,1089.0,4.474,1.0,-0.749,-0.524
+Rawalpindi,Shalley Valley,Mid-range,0,102,6305.023,10250000.0,1633.5,4.069,1.0,-0.361,0.194
+Rawalpindi,Sher Zaman Colony,Mid-range,0,23,5427.087,13500000.0,2722.5,4.609,1.0,-0.4,0.802
+Rawalpindi,Tench Bhata,Cheap,2,18,5506.433,7500000.0,1429.35,4.722,1.0,-0.976,0.164
+Rawalpindi,Tulsa Road,Mid-range,0,72,5808.631,12500000.0,1633.5,4.208,1.0,-0.333,0.576
+Rawalpindi,Westridge,Mid-range,0,86,7189.731,21000000.0,2994.8,5.081,1.0,0.663,0.651

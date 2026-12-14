@@ -1,0 +1,147 @@
+{
+  "question": "Does price per square foot differ between cities?",
+  "h0": "The median price per sq ft is the same in every city.",
+  "h1": "At least one city has a different median price per sq ft.",
+  "alpha": 0.05,
+  "normality_check": [
+    {
+      "city": "Faisalabad",
+      "n": 2727,
+      "median_ppsf": 6427.9,
+      "shapiro_p": 6.052557529015554e-11,
+      "dagostino_p": 3.692660574322458e-67,
+      "looks_normal": false
+    },
+    {
+      "city": "Islamabad",
+      "n": 11903,
+      "median_ppsf": 7713.5,
+      "shapiro_p": 3.3561415237439877e-14,
+      "dagostino_p": 0.0,
+      "looks_normal": false
+    },
+    {
+      "city": "Karachi",
+      "n": 26914,
+      "median_ppsf": 7897.1,
+      "shapiro_p": 1.2786266683758335e-21,
+      "dagostino_p": 0.0,
+      "looks_normal": false
+    },
+    {
+      "city": "Lahore",
+      "n": 25727,
+      "median_ppsf": 7713.5,
+      "shapiro_p": 7.868778258869834e-08,
+      "dagostino_p": 0.0,
+      "looks_normal": false
+    },
+    {
+      "city": "Rawalpindi",
+      "n": 8296,
+      "median_ppsf": 6203.3,
+      "shapiro_p": 3.511723987081617e-13,
+      "dagostino_p": 0.0,
+      "looks_normal": false
+    }
+  ],
+  "all_groups_normal": false,
+  "levene_statistic": 2622.30298512198,
+  "levene_p_value": 0.0,
+  "equal_variances": false,
+  "test_used": "Kruskal-Wallis H test",
+  "why_this_test": "Price per sq ft is not normally distributed in the cities and/or the variances are not equal, so the non-parametric Kruskal-Wallis test is used instead of ANOVA.",
+  "statistic": 3106.1248580769447,
+  "p_value": 0.0,
+  "effect_size_name": "epsilon squared",
+  "effect_size": 0.04105403321877325,
+  "effect_size_label": "small",
+  "anova_reference": {
+    "f_statistic": 1129.260082945575,
+    "p_value": 0.0
+  },
+  "reject_h0": true,
+  "posthoc_pairs": [
+    {
+      "city_a": "Faisalabad",
+      "city_b": "Islamabad",
+      "median_a": 6427.9,
+      "median_b": 7713.5,
+      "p_bonferroni": 6.558097594242476e-95,
+      "significant": true
+    },
+    {
+      "city_a": "Faisalabad",
+      "city_b": "Karachi",
+      "median_a": 6427.9,
+      "median_b": 7897.1,
+      "p_bonferroni": 2.322190884172451e-102,
+      "significant": true
+    },
+    {
+      "city_a": "Faisalabad",
+      "city_b": "Lahore",
+      "median_a": 6427.9,
+      "median_b": 7713.5,
+      "p_bonferroni": 2.4311800659279715e-173,
+      "significant": true
+    },
+    {
+      "city_a": "Faisalabad",
+      "city_b": "Rawalpindi",
+      "median_a": 6427.9,
+      "median_b": 6203.3,
+      "p_bonferroni": 8.159596182404408e-12,
+      "significant": true
+    },
+    {
+      "city_a": "Islamabad",
+      "city_b": "Karachi",
+      "median_a": 7713.5,
+      "median_b": 7897.1,
+      "p_bonferroni": 0.757073384165595,
+      "significant": false
+    },
+    {
+      "city_a": "Islamabad",
+      "city_b": "Lahore",
+      "median_a": 7713.5,
+      "median_b": 7713.5,
+      "p_bonferroni": 1.3260237049873485e-06,
+      "significant": true
+    },
+    {
+      "city_a": "Islamabad",
+      "city_b": "Rawalpindi",
+      "median_a": 7713.5,
+      "median_b": 6203.3,
+      "p_bonferroni": 0.0,
+      "significant": true
+    },
+    {
+      "city_a": "Karachi",
+      "city_b": "Lahore",
+      "median_a": 7897.1,
+      "median_b": 7713.5,
+      "p_bonferroni": 1.0194860684246493e-14,
+      "significant": true
+    },
+    {
+      "city_a": "Karachi",
+      "city_b": "Rawalpindi",
+      "median_a": 7897.1,
+      "median_b": 6203.3,
+      "p_bonferroni": 0.0,
+      "significant": true
+    },
+    {
+      "city_a": "Lahore",
+      "city_b": "Rawalpindi",
+      "median_a": 7713.5,
+      "median_b": 6203.3,
+      "p_bonferroni": 0.0,
+      "significant": true
+    }
+  ],
+  "conclusion": "We reject H0 (p < 0.001 < 0.05). Price per square foot is NOT the same in all cities. Karachi has the highest median (PKR 7,897/sq ft) and Rawalpindi the lowest (PKR 6,203/sq ft). The effect size is small (epsilon squared = 0.041), so the city explains part of the price difference but location within the city, size and type matter as well. 9 of 10 city pairs differ significantly."
+}

@@ -1,0 +1,10 @@
+step,rows_before,rows_after,rows_removed,note
+0. Raw data loaded,168446,168446,0,all listings
+1. Keep sale listings only,168446,120655,47791,rentals removed
+2. Keep houses and flats only,120655,116094,4561,"portions, rooms, farm houses, penthouses removed"
+3. Drop missing / zero price or size,116094,116084,10,
+4. Convert sizes to square feet,116084,116084,0,"1 marla = 272.25 sq ft, 1 kanal = 20 marla"
+5. Remove duplicate listings,116084,78824,37260,re-posted listings
+6. Repair lost decimal in size,78824,78824,0,"29,915 sizes divided by 10"
+7. Fix impossible room counts,78824,78824,0,"25,277 bedroom/bath values filled"
+"8. Remove outliers (1.5 IQR, log, per city)",78824,75567,3257,"price, size and price per sq ft"

@@ -1,0 +1,76 @@
+{
+  "best_model": "Random Forest",
+  "models": [
+    {
+      "model": "Baseline (mean price)",
+      "MAE": 17215325.117360093,
+      "RMSE": 26478896.18552879,
+      "R2": -7.593249004234082e-06,
+      "MAPE_percent": 157.0083381604118,
+      "train_R2": 0.0,
+      "seconds": 1.5
+    },
+    {
+      "model": "Linear Regression",
+      "MAE": 4835401.419038158,
+      "RMSE": 9265706.516178137,
+      "R2": 0.8775494826876253,
+      "MAPE_percent": 23.580650374592043,
+      "train_R2": 0.8706566574136465,
+      "seconds": 1.6
+    },
+    {
+      "model": "Decision Tree",
+      "MAE": 4835569.091070412,
+      "RMSE": 9354880.820523325,
+      "R2": 0.8751811830447885,
+      "MAPE_percent": 24.13596809266557,
+      "train_R2": 0.894239868055703,
+      "seconds": 3.5
+    },
+    {
+      "model": "Random Forest",
+      "MAE": 4488050.719352923,
+      "RMSE": 8712997.121870765,
+      "R2": 0.8917223840204483,
+      "MAPE_percent": 21.979037479232545,
+      "train_R2": 0.9077506294084781,
+      "seconds": 113.0
+    }
+  ],
+  "best_metrics": {
+    "model": "Random Forest",
+    "MAE": 4488050.719352923,
+    "RMSE": 8712997.121870765,
+    "R2": 0.8917223840204483,
+    "MAPE_percent": 21.979037479232545,
+    "train_R2": 0.9077506294084781,
+    "seconds": 113.0
+  },
+  "error_band": {
+    "q10": 0.7167050316462268,
+    "q25": 0.85732527905507,
+    "q50": 1.0116562464709333,
+    "q75": 1.1801266510302575,
+    "q90": 1.395225589362051
+  },
+  "n_train": 60453,
+  "n_test": 15114,
+  "n_listings": 75567,
+  "n_cities": 5,
+  "n_areas": 1405,
+  "inputs": [
+    "city",
+    "area_name",
+    "property_type",
+    "area_sqft",
+    "bedrooms",
+    "bathrooms"
+  ],
+  "target_note": "Models 2-4 learn log(price); metrics are in PKR on the 20% test set.",
+  "model_size_mb": 16.470901,
+  "area_sqft_range": [
+    272.3,
+    17424.0
+  ]
+}

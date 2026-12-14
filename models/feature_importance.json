@@ -1,0 +1,72 @@
+{
+  "by_input": {
+    "area_sqft": 0.5944252406030931,
+    "bathrooms": 0.15200294999759323,
+    "bedrooms": 0.0989552884270902,
+    "area_name": 0.09611149101414225,
+    "city": 0.03643954876213669,
+    "property_type": 0.022065481195944647
+  },
+  "top_encoded_columns": [
+    {
+      "feature": "area_sqft",
+      "importance": 0.5944252406030931
+    },
+    {
+      "feature": "bathrooms",
+      "importance": 0.15200294999759323
+    },
+    {
+      "feature": "bedrooms",
+      "importance": 0.0989552884270902
+    },
+    {
+      "feature": "area_name_DHA Defence",
+      "importance": 0.0303471365572072
+    },
+    {
+      "feature": "city_Karachi",
+      "importance": 0.019295024612911375
+    },
+    {
+      "feature": "property_type_Flat",
+      "importance": 0.01243637243890734
+    },
+    {
+      "feature": "property_type_House",
+      "importance": 0.009629108757037307
+    },
+    {
+      "feature": "city_Rawalpindi",
+      "importance": 0.006876215354169424
+    },
+    {
+      "feature": "city_Islamabad",
+      "importance": 0.005782639372595468
+    },
+    {
+      "feature": "area_name_Bahria Town Karachi",
+      "importance": 0.005271780388395366
+    },
+    {
+      "feature": "city_Lahore",
+      "importance": 0.003639507159539501
+    },
+    {
+      "feature": "area_name_Gadap Town",
+      "importance": 0.0033774404981699933
+    },
+    {
+      "feature": "area_name_Clifton",
+      "importance": 0.0030543090938300243
+    },
+    {
+      "feature": "area_name_F-7",
+      "importance": 0.0021786706855678024
+    },
+    {
+      "feature": "area_name_G-11",
+      "importance": 0.0020401358260134974
+    }
+  ]
+}

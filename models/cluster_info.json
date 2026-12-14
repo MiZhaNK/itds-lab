@@ -1,0 +1,78 @@
+{
+  "features": [
+    "log_avg_ppsf",
+    "log_median_price"
+  ],
+  "elbow_k": 4,
+  "chosen_k": 3,
+  "silhouette_at_k": 0.3863366904742688,
+  "elbow_scores": [
+    {
+      "k": 2,
+      "inertia": 459.7281266253295,
+      "silhouette": 0.4618385718650823
+    },
+    {
+      "k": 3,
+      "inertia": 296.21411438409825,
+      "silhouette": 0.3863366904742688
+    },
+    {
+      "k": 4,
+      "inertia": 222.68173285443223,
+      "silhouette": 0.36057395300969114
+    },
+    {
+      "k": 5,
+      "inertia": 176.985769922883,
+      "silhouette": 0.38592170268112963
+    },
+    {
+      "k": 6,
+      "inertia": 139.73687991316837,
+      "silhouette": 0.38442263183719994
+    },
+    {
+      "k": 7,
+      "inertia": 119.82342998930551,
+      "silhouette": 0.3791749617283634
+    },
+    {
+      "k": 8,
+      "inertia": 104.1639700976115,
+      "silhouette": 0.3615154127294609
+    }
+  ],
+  "pca_explained_variance": [
+    0.8646783590036783,
+    0.1353216409963217
+  ],
+  "thresholds": {
+    "cheap_below": 6462.360652501795,
+    "premium_above": 10322.908983387984
+  },
+  "summary": [
+    {
+      "category": "Cheap",
+      "areas": 144,
+      "avg_price_per_sqft": 5397.0,
+      "median_price": 5975000.0,
+      "median_area_sqft": 1212.0
+    },
+    {
+      "category": "Mid-range",
+      "areas": 252,
+      "avg_price_per_sqft": 7528.0,
+      "median_price": 12000000.0,
+      "median_area_sqft": 1402.0
+    },
+    {
+      "category": "Premium",
+      "areas": 61,
+      "avg_price_per_sqft": 13118.0,
+      "median_price": 35000000.0,
+      "median_area_sqft": 2722.0
+    }
+  ],
+  "n_areas": 457
+}

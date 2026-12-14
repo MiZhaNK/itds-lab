@@ -1,0 +1,10 @@
+{
+  "00_data_journey.png": "45% of the raw rows survive cleaning. Rentals, non-house types and re-posted duplicates are the biggest removals; the outlier rule removes only a few percent.",
+  "01_price_distribution.png": "Prices are strongly right-skewed (skewness 3.2): the mean (PKR 2.29 Crore) is above the median (PKR 1.40 Crore). On a log scale the shape is close to a bell curve, which is why the models learn log(price).",
+  "02_avg_price_by_city.png": "Islamabad has the highest average asking price and Faisalabad the lowest; the gap is about 2.3x. Medians sit below means in every city, so a few very expensive homes pull the averages up.",
+  "03_price_per_sqft_by_city.png": "Per square foot, Karachi is the most expensive city (about PKR 9,618/sq ft) and Rawalpindi the cheapest (about PKR 6,376/sq ft). Price per sq ft removes the effect of house size, so this is the fairer city comparison.",
+  "04_price_vs_size.png": "Bigger homes cost more: log(size) and log(price) have a correlation of 0.87. The wide vertical spread at the same size shows that location matters a lot too, which is why area name is a model input.",
+  "05_top10_expensive_areas.png": "E-7 (Islamabad) is the most expensive area with a median of PKR 20.00 Crore. Islamabad has 7 of the top 10 areas.",
+  "06_correlation_heatmap.png": "area_sqft has the strongest link with log(price) (r = 0.79), followed by bathrooms (r = 0.70). Bedrooms and bathrooms are highly correlated with each other (r = 0.83), so they carry overlapping information.",
+  "07_primary_vs_secondary.png": "In the 5 cities found in both datasets, the 2023 median price per sq ft is on average 85% higher than in 2018-19, which fits the high inflation of those years. The city ranking is similar (Spearman rho = 0.82), so the primary data still gives a sensible picture of relative prices."
+}

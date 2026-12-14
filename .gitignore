@@ -1,0 +1,29 @@
+# Raw Kaggle downloads are large: keep them only on your computer
+data/raw/*.csv
+data/raw/*.zip
+
+# Python / Jupyter clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+notebooks/*.ipynb
+
+# Virtual environments and editors
+.venv/
+venv/
+env/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit secrets (never commit)
+.streamlit/secrets.toml
+app/users.db
+app/users.db-shm
+app/users.db-wal
+
+# NOTE: data/processed/ and models/ ARE committed on purpose:
+# the deployed app needs clean_listings.csv, area_clusters.csv and model.joblib.
